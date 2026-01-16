@@ -34,7 +34,7 @@ module automatic_washing_machine (
     reg [2:0] current_state, next_state;
 
     // ==========================
-    // 1️⃣ State Register
+    // State Register
     // ==========================
     always @(posedge clk or posedge reset) begin
         if (reset)
@@ -44,7 +44,7 @@ module automatic_washing_machine (
     end
 
     // ==========================
-    // 2️⃣ Next State Logic
+    // Next State Logic
     // ==========================
     always @(*) begin
         next_state = current_state;
@@ -83,7 +83,7 @@ module automatic_washing_machine (
     end
 
     // ==========================
-    // 3️⃣ Output Logic (Moore)
+    //  Output Logic (Moore)
     // ==========================
     always @(*) begin
         // Default outputs
@@ -135,3 +135,4 @@ module automatic_washing_machine (
     end
 
 endmodule
+
